@@ -2,21 +2,25 @@
 Implement customer CRUD API using nodejs and expressjs
 # Design/Implementation
 We have followed below steps to successfully complete this lab assignment:
-## Step -1: We make sure all the pre-requisites are ready before start of the project and below are the technologies/languages used:	
+## Step -1: 
+We make sure all the pre-requisites are ready before start of the project and below are the technologies/languages used:	
 1.	WebStorm IDE
 2.	Node
 3.	Npm
 4.	Expressjs
 
-## Step-2: We analyzed already existing source code and done changes on top of that.
-## Step-3: Using below command installed and imported lodash package, yarg and fs into app.js file
+## Step-2:
+ We analyzed already existing source code and done changes on top of that.
+## Step-3:
+ Using below command installed and imported lodash package, yarg and fs into app.js file
 1.	Command: $npm i - - save lodash
            Importing:  const _ = require('lodash');
 2.	Command: $npm i - - save yarg
             Imported: const yargs = require('yargs');
 3.	Import file system module to make use of utilities functions under that 
  const fs =  require('fs');
-## Step-4: Created app.js, customers.js and customer.json files and using below require method we can access methods of customers.js to app.js file.
+## Step-4: 
+Created app.js, customers.js and customer.json files and using below require method we can access methods of customers.js to app.js file.
 	const customers = require('./customers.js');
 should exports all the methods to app.js in order to access customer.js mentods in app.js file
 module.exports = {
@@ -24,19 +28,22 @@ module.exports = {
 };
 
 
-## Step-5: Created command line options to configure customer properties
+## Step-5: 
+Created command line options to configure customer properties
 
 app.js
  ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/1.jpg)
 
-## Step-6: Created “saveCustomers” which is used to save customers details into JSON format and by converting into string format and also created “logCustomer” method to show the output on the command line. We have used these 2 methods in multiple places to save and log customer details
+## Step-6: 
+Created “saveCustomers” which is used to save customers details into JSON format and by converting into string format and also created “logCustomer” method to show the output on the command line. We have used these 2 methods in multiple places to save and log customer details
 
 Customer.js
 
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/2.jpg)
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/3.jpg)
  
-## Step-7: Configured “add” command and Created “addCustomer” function to add customer with properties id, name and email. Before adding we are doing duplicate check if customer is already existing or not by fetching already existing customers using “fetchCustomer” method. 
+## Step-7: 
+Configured “add” command and Created “addCustomer” function to add customer with properties id, name and email. Before adding we are doing duplicate check if customer is already existing or not by fetching already existing customers using “fetchCustomer” method. 
 
 app.js
  
@@ -45,7 +52,8 @@ app.js
 customer.js
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/5.jpg) 
 
-## Step-8: Similarly, configured “update” command and created Update method to update already existing customer details
+## Step-8: 
+Similarly, configured “update” command and created Update method to update already existing customer details
 App.js
 
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/6.jpg) 
@@ -54,7 +62,8 @@ customer.js
 
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/7.jpg)
  
-## Step-9: Implemented “list” command configuration and created function to read and get the single or list of customers
+## Step-9: 
+Implemented “list” command configuration and created function to read and get the single or list of customers
 app.js
  
 
@@ -64,7 +73,8 @@ customer.js
 
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/9.jpg)
  
-## Step-10: Below methods are used to configured “remove” command and remove customer details from the list of the customers
+## Step-10: 
+Below methods are used to configured “remove” command and remove customer details from the list of the customers
 app.js
 ![](https://raw.githubusercontent.com/DharaniMuli/ASE_Lab6/master/ScreenShots/10.jpg)
  
